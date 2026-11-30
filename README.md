@@ -4,7 +4,8 @@ He co-founded [Software Carpentry](https://carpentries.org),
 and [It Will Never Work in Theory](https://neverworkintheory.org),
 and has written or edited fourteen technical books and two for children.
 Greg is a member of the [Python Software Foundation](https://www.python.org/psf/)
-and a recipient of [ACM SIGSOFT's Influential Educator of the Year award](https://www.sigsoft.org/awards/influentialEducatorAward.html).
+and a recipient of [ACM SIGSOFT's Influential Educator of the Year award](https://www.sigsoft.org/awards/influentialEducatorAward.html),
+and is a signatory of [The Contributor Pledge](https://contributorpledge.com/signatories/0d70cfab-45ec-4e2e-a839-518ec5681923).
 
 - [Personal site](https://third-bit.com/)
 - [*Software Design by Example in Python*](https://third-bit.com/sdxpy/)
